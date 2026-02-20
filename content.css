@@ -1,0 +1,15 @@
+/* Collapsed (filtered) posts: fully removed from visual flow.
+   margin/padding/border are zeroed so wrappers leave no gap.
+   opacity:0 prevents any partial rendering during transitions. */
+[data-lf-hidden] {
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  opacity: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
